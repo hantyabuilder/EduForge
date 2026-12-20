@@ -1,0 +1,6 @@
+{
+  "name": "EduForge Multi-Agent Curriculum & Tutor Studio",
+  "description": "Studio perancangan kurikulum pelatihan terstruktur dan simulasi tutor evaluasi otomatis berbasis 4 Agen AI spesialis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
